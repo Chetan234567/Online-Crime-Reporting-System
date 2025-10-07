@@ -44,11 +44,5 @@
 -	Police can close the case and file the charge-sheet.
 - Login Credential for every Police would be provided by respective Incharge.
 
-## [Database Schema](./DB)
 
-### ✨ Screenshots (Few) :
-  ![](screenshot/home.jpg)
-  ![](screenshot/complain.jpg)
-  ![](screenshot/history.jpg)
-  ![](screenshot/head.jpg)
 
